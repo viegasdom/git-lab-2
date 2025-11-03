@@ -1,6 +1,28 @@
 resource "lab" "main" {
-  title       = "bruno-1"
-  description = "Outline the lab's learning objectives, topics, and prerequisites."
+  title       = "Getting started with Git"
+  description = "In this lab you're going to learn git!"
 
   layout = resource.layout.single_panel
+  settings {
+    theme = "modern-dark"
+    timelimit {
+      duration   = "3m"
+      extend     = "5m"
+      show_timer = true
+    }
+    idle {
+      enabled      = true
+      timeout      = "1m"
+      show_warning = true
+    }
+  }
+  content {
+    chapter "cloning-repositories" {
+      title = "Cloning repositories"
+      page "use-git-to-clone-a-repository" {
+        title     = "Use git to clone a repository"
+        reference = resource.page.use-git-to-clone-a-repository
+      }
+    }
+  }
 }
