@@ -11,9 +11,9 @@ resource "lab" "main" {
       show_timer = true
     }
     idle {
-      enabled      = true
+      enabled      = false
       timeout      = "1m"
-      show_warning = true
+      show_warning = false
     }
   }
   content {
