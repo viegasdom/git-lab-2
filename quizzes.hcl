@@ -6,5 +6,5 @@ resource "single_choice_question" "command-to-use-on-clone" {
   question    = "What git command should you use to clone a repository?"
   answer      = "clone"
   distractors = ["pull", "push", "rebase"]
-  hints       = []
+  hints       = ["It's in the question"]
 }
