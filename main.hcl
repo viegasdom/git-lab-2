@@ -6,7 +6,7 @@ resource "lab" "main" {
   settings {
     theme = "modern-dark"
     timelimit {
-      duration   = "3m"
+      duration   = "20m"
       extend     = "5m"
       show_timer = true
     }
